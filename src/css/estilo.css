@@ -8,8 +8,15 @@ box-sizing: border-box;
 
 body{
 font-family: 'Inter', sans-serif;
-background-color: #f4f7fb;
+background-color: #ffffff;
 color: #042C53;
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+}
+
+main{
+flex: 1;
 }
 
 header{
@@ -67,7 +74,7 @@ color: #185FA5;
 font-size: 22px;
 }
 
-.sobre {
+.sobre{
 padding: 40px;
 }
 
@@ -109,7 +116,7 @@ border: 1px solid #B5D4F4;
 border-radius: 10px;
 padding: 15px;
 text-align: center;
-transition: 0.3s;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .card:hover{
@@ -143,20 +150,22 @@ font-weight: bold;
 color: #185FA5;
 }
 
-h2 {
-  font-family: "Abel", sans-serif;
-  font-weight: 700;
-  font-style: normal;
+h2{
+font-family: "Abel", sans-serif;
+font-weight: 700;
+font-style: normal;
 }
 
-a {
-  font-family: "Bebas Neue", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+a{
+font-family: "Bebas Neue", sans-serif;
+font-weight: 400;
+font-style: normal;
 }
 
-#carrinho-lista{
-padding: 40px;
+#carrinho-container{
+display: flex;
+flex-direction: column;
+gap: 20px;
 }
 
 #total{
@@ -185,15 +194,41 @@ border: none;
 padding: 12px 25px;
 border-radius: 30px;
 cursor: pointer;
-transition: 0.3s;
-  font-family: "Abel", sans-serif;
-  font-weight: 600;
-  font-style: normal;
+transition: background-color 0.3s ease, transform 0.3s ease;
+font-family: "Abel", sans-serif;
+font-weight: 600;
+font-style: normal;
 }
 
 button:hover{
-background-color: #2471be;
-transform: scale(1.05);
+background-color: #0C447C;
+transform: translateY(-3px);
+}
+
+.carrinho-card{
+display: flex;
+align-items: center;
+gap: 20px;
+text-align: left;
+}
+
+.carrinho-card img{
+width: 180px;
+height: 180px;
+object-fit: contain;
+background-color: #E6F1FB;
+border-radius: 8px;
+padding: 10px;
+}
+
+.carrinho-card div{
+flex: 1;
+}
+
+.carrinho-card p:last-of-type{
+font-size: 18px;
+font-weight: bold;
+color: #185FA5;
 }
 
 @media(max-width: 640px){
@@ -204,17 +239,34 @@ padding: 20px;
 }
 
 .banner h2{
-    font-size: 28px;
+font-size: 28px;
 }
 
 .produtos,
 .abaixo,
-#carrinho-lista{
-    padding: 20px;
+#carrinho-container{
+padding: 20px;
 }
 
 .cards-container{
-    grid-template-columns: 1fr;
+grid-template-columns: 1fr;
 }
 
+.carrinho-card{
+flex-direction: column;
+align-items: flex-start;
+}
+
+.carrinho-card img{
+width: 100%;
+height: 220px;
+}
+}
+
+footer{
+background-color: #042C53;
+color: white;
+text-align: center;
+padding: 20px;
+margin-top: 40px;
 }
