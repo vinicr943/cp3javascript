@@ -74,7 +74,7 @@ function mostrarProdutos() {
             <img src="${assetsPath}${item.imagem}" alt="${item.nome}">
             <h3>${item.nome}</h3>
             <p>${item.descricao}</p>
-            <p>R$ ${item.preco.toFixed(2)}</p>
+            <p class="card-preco"><strong>R$ ${item.preco.toFixed(2)}</strong></p>
             <button onclick="adicionarCarrinho(${item.id})">
                 Adicionar ao carrinho
             </button>
